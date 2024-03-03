@@ -19,3 +19,5 @@ What you Need
 * Raspberry Pi Device - Raspberry Pi 4
 * Operating System - Raspberry Pi OS (other) - Raspberry Pi OS Lite (64-bit)
 * Storage - "SD CARD"
+
+![](https://github.com/UnluckyTech/raspi-sb/blob/main/image/os.gif)
