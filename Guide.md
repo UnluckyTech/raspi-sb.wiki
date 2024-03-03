@@ -17,5 +17,7 @@ What you Need
 1. Insert the SD Card into PC with the Reader. 
 2. Launch [Imager](https://www.raspberrypi.com/software/)
 > Raspberry Pi Device - Raspberry Pi 4
+
 > Operating System - Raspberry Pi OS (other) - Raspberry Pi OS Lite (64-bit)
+
 > Storage - "SD CARD"
