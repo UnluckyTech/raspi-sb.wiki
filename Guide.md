@@ -14,4 +14,8 @@ What you Need
 
 ![](https://github.com/UnluckyTech/raspi-sb/blob/main/image/imager.gif)
 
-Insert the SD Card into your PC with the Reader. Launch the [Imager](https://www.raspberrypi.com/software/)
+1. Insert the SD Card into PC with the Reader. 
+2. Launch [Imager](https://www.raspberrypi.com/software/)
+> Raspberry Pi Device - Raspberry Pi 4
+> Operating System - Raspberry Pi OS (other) - Raspberry Pi OS Lite (64-bit)
+> Storage - "SD CARD"
