@@ -6,6 +6,12 @@ This guide will explain how you can download and use this script to turn a Raspb
 Technically this can be used on any Debian based distribution but for the sake of this guide we will be installing within "Raspberry Pi OS Lite (64-bit)
 
 What you Need
-- Raspberry Pi 4
-- SD Card
-- SD Card Reader
+- [Raspberry Pi 4](https://amzn.to/3V1v1a7)
+- [Micro SD Card](https://amzn.to/49Ce1vx)
+- [SD Card Reader](https://amzn.to/49TZStl)
+
+## Install Raspberry Pi OS Lite (64-bit)
+
+![](https://github.com/UnluckyTech/raspi-sb/blob/main/image/imager.gif)
+
+Insert the SD Card into your PC with the Reader. Launch the [Imager](https://www.raspberrypi.com/software/)
