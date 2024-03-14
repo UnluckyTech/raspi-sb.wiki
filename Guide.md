@@ -75,7 +75,3 @@ chmod +x ./main.sh
 * Repair Installation - If one of the containers stop responding you can run this script.
 
 10. That's it! Full Installation is the recommended option due to you never having to interact with any additional settings.
-
-WARNING: Ensure you remain in the terminal window while the script runs. As of now there is a issue when it prompts to restart during
-tailscale and ufw installations the ui fails to respond. IF the issue occurs you can exit the script and go into custom installation. Select the containers that were not installed and finish from there
-
