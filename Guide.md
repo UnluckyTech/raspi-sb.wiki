@@ -29,6 +29,12 @@ What you Need
 
 NOTE: We will ssh into the system once installed so you need to have these settings set to what you prefer. Hostname is used to identify the device on the network and get the "IP Address" needed to access the device. User and Password is required to log into device.
 
+IF ON LINUX, use nmap to scan the network for the pi.
+
+```
+sudo nmap -sn 192.168.1.0/24
+```
+
 4. Once installed insert SD Card into the pi and power it on. It may take 3-5 minutes for initial start up but once completed you will need to identify the IP Address assigned to the pi. Refer to the Network page to view some ways to find such.
 
 ## SSH
